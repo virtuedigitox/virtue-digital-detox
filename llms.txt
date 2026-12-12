@@ -1,0 +1,26 @@
+# Virtue: Digital Detox
+> Android app and website blocker with optional money-backed screen-time commitments, Focus Sessions, and anti-bypass protection.
+
+Virtue helps people reduce phone addiction by combining strict app/website blocking with real stakes. Stay within your limits to keep your commitment and earn rewards; break the commitment and the stake is forfeited.
+
+## Main
+- [Home](https://virtue-digital-detox.in/): Product overview and how Virtue works
+- [Google Play](https://play.google.com/store/apps/details?id=com.tools.virtue.app): Install Virtue: App & Website Blocker
+- [About](https://virtue-digital-detox.in/about.html): Mission and founders
+- [Blog](https://virtue-digital-detox.in/blog/): Guides on screen time, phone addiction, and digital detox
+- [Privacy](https://virtue-digital-detox.in/privacy-policy.html): Data and Accessibility Service practices
+- [Terms](https://virtue-digital-detox.in/terms-conditions.html): Terms of use
+
+## Use cases
+- [For students](https://virtue-digital-detox.in/use-case-students.html): Block distractions during study and exams
+- [For work](https://virtue-digital-detox.in/use-case-work.html): Protect deep-work time
+- [For parents](https://virtue-digital-detox.in/use-case-parents.html): Healthier device boundaries at home
+- [For wellbeing](https://virtue-digital-detox.in/use-case-wellbeing.html): Sleep, focus, and digital balance
+
+## Key facts
+- Platform: Android (Google Play package `com.tools.virtue.app`)
+- Core features: app blocking, website blocking, schedules, daily usage limits, Focus Sessions, widgets
+- Differentiator: optional money commitment + anti-bypass design + Virtue Coins / rewards
+- Free to download; commitment amounts are optional and user-chosen
+- Support: support@virtue-digital-detox.in
+- Company: Virtue Digital Detox (India)

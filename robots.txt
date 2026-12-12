@@ -3,25 +3,26 @@
 
 User-agent: *
 Allow: /
-
-# Sitemap location
-Sitemap: https://virtue-digital-detox.in/sitemap.xml
-
-# Disallow admin and private directories
 Disallow: /admin/
 Disallow: /private/
-
-# Allow all other pages to be indexed
-Allow: /*.html$
-Allow: /*.css$
-Allow: /*.js$
-
-# Crawl-delay: 10  # Uncomment if needed to limit crawl rate
-
-# Block common crawl paths that might be irrelevant
 Disallow: /search
 Disallow: /?s=
 Disallow: /*?s=
 Disallow: /*&s=
 Disallow: /*?*
 Disallow: /*?
+
+# Explicitly allow major AI search / citation crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://virtue-digital-detox.in/sitemap.xml
